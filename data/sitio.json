@@ -1,0 +1,66 @@
+{
+  "empresa": {
+    "nombre": "DUALco",
+    "ubicacion": "San José, Costa Rica",
+    "logo": "assets/marca/facebook.jpg",
+    "logoDePerfil": true,
+    "telefono": "+506 8342 1854",
+    "correo": "dualconsultorescr@gmail.com",
+    "facebook": "https://www.facebook.com/dualconsultores.cr/",
+    "whatsapp": "50683421854"
+  },
+  "seo": {
+    "urlBase": "",
+    "inicio": {
+      "titulo": "Arquitectura y construcción en San José, Costa Rica | DUALco",
+      "descripcion": "DUALco diseña y construye en Costa Rica. Consulta sobre obras nuevas, remodelaciones, ampliaciones, planos constructivos y gestión de permisos en San José."
+    },
+    "contacto": {
+      "titulo": "Contacto | DUALco Arquitectura y Construcción en Costa Rica",
+      "descripcion": "Habla con DUALco en San José, Costa Rica, sobre diseño, construcción o remodelación. Llama, escribe por correo o prepara tu consulta por WhatsApp."
+    }
+  },
+  "navegacion": ["Inicio", "Nosotros", "Servicios", "Proyectos", "Contacto"],
+  "portada": {
+    "titulo": "Arquitectura y\nconstrucción",
+    "descripcion": "Diseñamos, construimos y renovamos espacios en Costa Rica, desde los primeros planos hasta la entrega de la obra.",
+    "boton": "Ver proyectos",
+    "explorar": "Desliza para explorar"
+  },
+  "nosotros": {
+    "titulo": "Somos DUALco",
+    "texto": "Somos una consultora de arquitectura y construcción en San José, Costa Rica. Trabajamos con quienes quieren construir, ampliar o darle un nuevo uso a un espacio.",
+    "detalle": "Partimos de lo que necesitas y de las condiciones del lugar. Te acompañamos en el diseño, los permisos, la ejecución de la obra y el mantenimiento de la infraestructura."
+  },
+  "servicios": {
+    "titulo": "Nuestros servicios",
+    "lista": [
+      ["Diseño y construcción", "Diseñamos y ejecutamos obras nuevas a partir de tus necesidades, las características del terreno y el presupuesto disponible."],
+      ["Remodelaciones y ampliaciones", "Reorganizamos ambientes y ampliamos espacios para adaptarlos a nuevos usos, tomando en cuenta la estructura existente."],
+      ["Planos y permisos", "Elaboramos planos constructivos y gestionamos los permisos y trámites necesarios para iniciar la obra."],
+      ["Mantenimiento de infraestructura", "Planificamos el mantenimiento preventivo y realizamos intervenciones correctivas para conservar las instalaciones."],
+      ["Consultoría", "Revisamos tu propuesta y te ayudamos a comparar alternativas de diseño, materiales y ejecución."]
+    ]
+  },
+  "galeria": {
+    "titulo": "Galería de proyectos",
+    "nota": "Visualizaciones ilustrativas generadas con IA. No corresponden a obras ejecutadas por DUALco.",
+    "imagenes": [
+      {"archivo":"villa.jpg","titulo":"Vivienda tropical","alt":"Casa de dos plantas con terraza de madera y piscina al atardecer"},
+      {"archivo":"patio.jpg","titulo":"Patio interior","alt":"Patio central con vegetación entre muros de concreto"},
+      {"archivo":"cocina.jpg","titulo":"Cocina abierta","alt":"Cocina de madera y piedra junto al jardín"}
+    ]
+  },
+  "contacto": {
+    "titulo": "Hablemos de tu proyecto",
+    "descripcion": "Cuéntanos qué tienes en mente o contáctanos directamente.",
+    "nombre": "Nombre completo",
+    "medio": "Teléfono o correo electrónico",
+    "servicio": "Servicio de interés",
+    "opcion": "Selecciona un servicio",
+    "mensaje": "Cuéntanos sobre tu proyecto",
+    "boton": "Abrir WhatsApp",
+    "aviso": "Podrás revisar el mensaje en WhatsApp antes de enviarlo.",
+    "saludo": "¡Hola, DUALco! Quisiera consultar sobre un proyecto."
+  }
+}

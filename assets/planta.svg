@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 430" fill="none" stroke="#dbeef7" stroke-width="1">
+  <defs>
+    <pattern id="deck" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0V6" opacity=".35"/></pattern>
+    <pattern id="tile" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 15V0H15" opacity=".3"/></pattern>
+    <g id="silla"><rect width="18" height="17" rx="4"/><path d="M1 4H17"/></g>
+    <g id="cama">
+      <rect width="68" height="76" rx="2"/><path d="M0 23H68M0 27L68 23M0 68H68"/>
+      <rect x="5" y="4" width="27" height="14" rx="3"/><rect x="36" y="4" width="27" height="14" rx="3"/>
+      <path d="M-20 0h16v18h-16zM72 0h16v18H72z"/><circle cx="-12" cy="9" r="5"/><circle cx="80" cy="9" r="5"/>
+    </g>
+    <g id="marca" stroke-width="2"><path d="M-4 4L4 -4"/></g>
+    <style>text{stroke:none;fill:#ffcf8a;font:12px monospace;text-anchor:middle}.rotulo{fill:#e3f1fa;font-size:10px;letter-spacing:1.4px}</style>
+  </defs>
+  <path d="M24 80H522M24 210H522M24 310H522M70 46V391M215 46V391M350 46V391M470 46V391" stroke-dasharray="12 3 2 3" opacity=".45"/>
+  <path fill="url(#tile)" d="M70 80H470V310H70Z"/>
+  <path fill="url(#deck)" d="M70 310H470V370H70Z"/>
+  <path d="M70 80H90M165 80H245M304 80H364M450 80H470V310H442M374 310H320M275 310H215M188 310H160M96 310H70V80M215 80V210H182M150 210H70M215 210V230M215 262V310M350 80V210H470M350 210V230M350 262V310" stroke-width="5"/>
+  <path d="M70 78H470M70 82H470M70 308H470M70 312H470M128 78v4M275 78v4M406 78v4M128 308v4M405 308v4"/>
+  <path d="M150 210v-32a32 32 0 0 1 32 32M215 262h-32a32 32 0 0 1 32-32M350 262h32a32 32 0 0 0-32-32"/>
+  <use href="#cama" x="109" y="93"/>
+  <path d="M73 213h42v93H73M73 235h42M73 257h42M73 279h42M73 213l42 22-42 22 42 22-42 27M352 83v123h25V83M377 183h90V83h-90"/>
+  <rect x="398" y="125" width="48" height="23" rx="9"/>
+  <circle cx="422" cy="136" r="3"/>
+  <path d="M381 188h80v16h-80zM386 191h24v10h-24zM430 191h24v10h-24z"/>
+  <rect x="255" y="119" width="54" height="32" rx="3"/>
+  <use href="#silla" x="260" y="103"/><use href="#silla" x="286" y="103"/>
+  <use href="#silla" transform="translate(278 167) rotate(180)"/><use href="#silla" transform="translate(304 167) rotate(180)"/>
+  <path d="M239 213h86v22h-86zM244 235v49h-22v-71h17M267 213v22M296 213v22M222 257h22M255 246h54v22h-54zM252 299h62v6h-62z"/>
+  <path d="M385 220h75v60h-75zM385 250h75M395 220v60M405 220v60M415 220v60M425 220v60M435 220v60M445 220v60M455 220v60M393 235h59v30h-57m6-5-6 5 6 5"/>
+  <path d="M80 317h90v45H80zM84 321h82v37H84zM374 317h85v45h-85zM378 321h77v37h-77z"/>
+  <g class="salas">
+    <text class="rotulo" x="141" y="193">DORMITORIO</text><text class="rotulo" x="282" y="187">COMEDOR</text>
+    <text class="rotulo" x="422" y="111">COCINA</text><text class="rotulo" x="282" y="287">SALA</text>
+    <text class="rotulo" x="271" y="344">TERRAZA</text>
+  </g>
+  <g stroke="#ffcf8a" stroke-width=".75">
+    <path d="M70 70V14M215 70V35M350 70V35M470 70V14M60 22H480M60 44H480M486 80h44M486 210h24M486 310h44M486 370h44M502 70V380M525 70V380M62 80H26M62 370H26M36 70V380"/>
+    <use href="#marca" x="70" y="22"/><use href="#marca" x="470" y="22"/><use href="#marca" x="70" y="44"/><use href="#marca" x="215" y="44"/><use href="#marca" x="350" y="44"/><use href="#marca" x="470" y="44"/>
+    <use href="#marca" x="502" y="80"/><use href="#marca" x="502" y="210"/><use href="#marca" x="502" y="310"/><use href="#marca" x="502" y="370"/>
+    <use href="#marca" x="525" y="80"/><use href="#marca" x="525" y="370"/><use href="#marca" x="36" y="80"/><use href="#marca" x="36" y="370"/>
+    <text x="270" y="17">16.00 m</text><text x="142" y="40">5.80</text><text x="282" y="40">5.40</text><text x="410" y="40">4.80</text>
+    <g transform="rotate(-90)"><text x="-145" y="498">5.20</text><text x="-260" y="498">4.00</text><text x="-340" y="498">2.40</text><text x="-225" y="521">11.60 m</text><text x="-225" y="31">11.60 m</text></g>
+    <path d="M36 394H525M490 405l-6 15 6-4 6 4z" fill="#ffcf8a"/>
+    <text x="55" y="415">A–01</text><text class="rotulo" x="265" y="415">PLANTA ARQUITECTÓNICA · ESQUEMA</text><text x="510" y="417">N</text>
+  </g>
+</svg>
